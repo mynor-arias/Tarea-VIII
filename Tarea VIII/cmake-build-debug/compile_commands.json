@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/mynor/Tarea VIII/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Tarea_VIII.dir\\main.cpp.obj -c \"C:\\Users\\mynor\\Tarea VIII\\main.cpp\"",
+  "file": "C:/Users/mynor/Tarea VIII/main.cpp",
+  "output": "C:/Users/mynor/Tarea VIII/cmake-build-debug/CMakeFiles/Tarea_VIII.dir/main.cpp.obj"
+}
+]

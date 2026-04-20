@@ -1,0 +1,3 @@
+C:/Users/mynor/TAREA VIII TAIL/cmake-build-debug/CMakeFiles/TAREA_VIII_TAIL.dir
+C:/Users/mynor/TAREA VIII TAIL/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/mynor/TAREA VIII TAIL/cmake-build-debug/CMakeFiles/rebuild_cache.dir
